@@ -1,0 +1,11 @@
+{
+    "model_name": "TRASH_In_MobileNetV2",
+    "model_file": "TRASH_In_final_float32.tflite",
+    "input_size": [224, 224],
+    "input_shape": [1, 224, 224, 3],
+    "input_dtype": "float32",
+    "color_mode": "RGB",
+    "preprocessing": "mobilenet_v2_preprocess_input",
+    "confidence_threshold": 0.80,
+    "output_classes": 6
+}

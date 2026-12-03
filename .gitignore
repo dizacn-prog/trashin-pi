@@ -1,0 +1,80 @@
+main_backup_before_integration.py
+transaction_service_backup.py
+
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# SQLite database and runtime files
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# Captured waste images
+captured_images/
+test_images/
+
+# Hardware calibration files
+calibration_lc1_tin_can.json
+calibration_lc2_plastic_bottle.json
+calibration_backup/
+
+# Temporary files and logs
+*.log
+*.tmp
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Camera diagnostic images
+home_check_*.jpg
+kiosk_camera_view.jpg
+
+# Runtime kiosk state
+kiosk_state.json
+
+# Captured waste images
+captured_images/
+
+# Database
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Load cell calibration
+calibration_lc1_tin_can.json
+calibration_lc2_plastic_bottle.json
+calibration_backup/
+
+# Secrets
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+
+# Unused model backups
+ai/models/TRASH_In_model_float32.tflite
+model.tflite
+
+# Upload queue (sorts waiting to be sent to the web system)
+outbox/

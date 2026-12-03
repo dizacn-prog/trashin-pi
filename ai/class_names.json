@@ -1,0 +1,18 @@
+{
+    "class_names": [
+        "Plastic Bottle",
+        "Glass Bottle",
+        "Tin Can",
+        "Residual Waste",
+        "Biodegradable Waste",
+        "Unsupported"
+    ],
+    "class_indices": {
+        "plastic_bottle": 0,
+        "glass_bottle": 1,
+        "tin_can": 2,
+        "residual": 3,
+        "biodegradable": 4,
+        "unsupported_other": 5
+    }
+}
